@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Design & Code Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <header id="navbar">
+        <a href="#" class="logo">Your Name</a>
+        <nav>
+            <a href="#work">Work</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="container">
+            <h1 class="hero-headline">I build beautiful, functional web experiences.</h1>
+            <p class="hero-subtext">Graphic Design meets **Frontend Development** to create pixel-perfect solutions.</p>
+            <a href="#work" class="cta-button">View My Work</a>
+        </section>
+
+        <section id="work" class="container">
+            <h2>Featured Projects</h2>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="code">Code</button>
+                <button class="filter-btn" data-filter="hybrid">Hybrid</button>
+            </div>
+            
+            <div class="project-grid">
+                <article class="project-card hybrid">
+                    <h3>E-Commerce Platform Rebuild</h3>
+                    <p class="tag-line">Design & Dev | HTML, CSS, JS</p>
+                    <a href="#" class="project-link">View Case Study →</a>
+                </article>
+                
+                <article class="project-card design">
+                    <h3>Branding: Coffee Shop Logo</h3>
+                    <p class="tag-line">Logo & Identity | Illustrator, Figma</p>
+                    <a href="#" class="project-link">View Details →</a>
+                </article>
+
+                <article class="project-card code">
+                    <h3>Data Visualization Tool</h3>
+                    <p class="tag-line">Frontend Logic | Vanilla JS, D3.js</p>
+                    <a href="#" class="project-link">View Demo →</a>
+                </article>
+
+                </div>
+        </section>
+
+        <section id="about" class="container">
+            <h2>My Story</h2>
+            <p class="about-bio">I didn't start with code. I started with pixels. My background in Graphic Design taught me the importance of aesthetics, and that led me to **HTML, CSS, and JavaScript**—the tools I use to bring those static visuals to life. I craft robust web interfaces that are both beautiful and functional.</p> 
+            <p class="about-bio">When I'm not designing UIs or structuring components, you can find me listening to music, which is my ultimate source of creative inspiration.</p>
+            <div class="tech-stack">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Figma</span>
+            </div>
+        </section>
+
+        <section id="contact" class="container">
+            <h2>Let's Connect 🎧</h2>
+            <p>Ready to discuss a project or just share music recommendations?</p>
+            <a href="mailto:youremail@example.com" class="cta-button secondary">Send Me an Email</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Your Name. Built with clean code and great rhythm.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
